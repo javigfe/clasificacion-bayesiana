@@ -14,6 +14,12 @@
 - Notion SDK
 - GSON para JSON
 
+## ⚠️ Comentarios 
+- Es necesario contar con un **API Key** y un **Database ID** de Notion para vincular la aplicación con el repositorio de Notion.  
+- Para las funciones de **importar/exportar**, debe existir un archivo llamado `output.csv` y `output.json` en el **Escritorio**. Puede descargar los archivos preparados aquí:
+
+
+
 
 
 
