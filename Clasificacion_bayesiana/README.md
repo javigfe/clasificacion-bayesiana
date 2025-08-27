@@ -7,12 +7,8 @@ Esta App realiza la clasificación de datos mediante el entrenamiento de un mode
 
 ## Parámetros para ejemplo de prueba (Predicción rendimiento de estudiantes):
 
-· Nombre de la variable clase: Evaluacion
-
-· Dominio de la clase (separados por comas): Insuficiente,Suficiente,Bien,Notable,Sobresaliente,Matricula de honor
-
-· Proporción de entrenamiento: 0,7
-
-· Datos de entrenamiento y testeo: [Datos de entrenamiento y testeo](Archivos_csv/data_entrenamiento.csv)
-
-· Datos de predicción: [Datos de predicción](Archivos_csv/data_prediccion.csv)
+- Nombre de la variable clase: Evaluacion
+- Dominio de la clase (separados por comas): Insuficiente,Suficiente,Bien,Notable,Sobresaliente,Matricula de honor
+- Proporción de entrenamiento: 0,7
+- Datos de entrenamiento y testeo: [Datos de entrenamiento y testeo](Archivos_csv/data_entrenamiento.csv)
+- Datos de predicción: [Datos de predicción](Archivos_csv/data_prediccion.csv)
