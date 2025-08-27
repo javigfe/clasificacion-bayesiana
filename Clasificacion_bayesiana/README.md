@@ -5,7 +5,7 @@ Esta App realiza la clasificación de datos mediante el entrenamiento de un mode
 🔗 **Probar la app aquí:** [Abrir en shinyapps.io](https://javigfe.shinyapps.io/presentacion/)
 
 
-Parámetros para ejemplo de prueba (Predicción rendimiento de estudiantes):
+## Parámetros para ejemplo de prueba (Predicción rendimiento de estudiantes):
 
 · Nombre de la variable clase: Evaluacion
 
