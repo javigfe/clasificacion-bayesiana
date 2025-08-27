@@ -8,8 +8,12 @@
 - 📤 Importación desde CSV/JSON
 
 ## 🛠️ Tecnologías
+- Patrón de diseño MVC
+- Programación Orientada a Objetos (POO)
 - Java Swing
 - Notion SDK
 - GSON para JSON
+
+
 
 
